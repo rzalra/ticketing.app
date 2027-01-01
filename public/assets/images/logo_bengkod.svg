@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <rect width="36" height="36" x="2" y="2" rx="8" fill="#1E3A8A"/>
+  <path d="M12 13h16v3H12v-3zm0 5.5h12v3H12v-3zm0 5.5h16v3H12v-3z" fill="#FFFFFF"/>
+  <text x="46" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#1E3A8A">BengTix</text>
+</svg>
